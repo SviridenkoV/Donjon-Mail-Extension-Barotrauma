@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+
+  <entityname.red_mark>Красная печать</entityname.red_mark>
+  <entitydescription.red_mark>Красная печать. Её можно поместить на бумагу или конверт</entitydescription.red_mark>
+
+  <entityname.white_mark>Белая печать</entityname.white_mark>
+  <entitydescription.white_mark>Белая печать. Её можно поместить на бумагу или конверт</entitydescription.white_mark>
+
+  <entityname.black_mark>Черная печать</entityname.black_mark>
+  <entitydescription.black_mark>Черная печать. Её можно поместить на бумагу или конверт</entitydescription.black_mark>
+
+  <entityname.purple_mark>Фиолетовая печать</entityname.purple_mark>
+  <entitydescription.purple_mark>Фиолетовая печать. Её можно поместить на бумагу или конверт</entitydescription.purple_mark>
+
+  <entityname.blue_mark>Синяя печать</entityname.blue_mark>
+  <entitydescription.blue_mark>Синяя печать. Её можно поместить на бумагу или конверт</entitydescription.blue_mark>
+
+  <entityname.brown_mark>Коричневая печать</entityname.brown_mark>
+  <entitydescription.brown_mark>Коричневая печать. Её можно поместить на бумагу или конверт</entitydescription.brown_mark>
+
+  <entityname.green_mark>Зелёная печать</entityname.green_mark>
+  <entitydescription.green_mark>Зелёная печать. Её можно поместить на бумагу или конверт</entitydescription.green_mark>
+
+  <entityname.yellow_mark>Желтая печать</entityname.yellow_mark>
+  <entitydescription.yellow_mark>Желтая печать. Её можно поместить на бумагу или конверт</entitydescription.yellow_mark>
+
+  <entityname.turquoise_mark>Бирюзовая печать</entityname.turquoise_mark>
+  <entitydescription.turquoise_mark>Бирюзовая печать. Её можно поместить на бумагу или конверт</entitydescription.turquoise_mark>
+
+  <entityname.envelope_no>Конверт без печати</entityname.envelope_no>
+  <entitydescription.envelope_no>Пустой конверт. На него можно поставить печать</entitydescription.envelope_no>
+
+  <entityname.envelope_white>Конверт с белой печатью</entityname.envelope_white>
+  <entitydescription.envelope_white>Конверт, запечатанный белой печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_white>
+
+  <entityname.envelope_yellow>Конверт с желтой печатью</entityname.envelope_yellow>
+  <entitydescription.envelope_yellow>Конверт, запечатанный желтой печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_yellow>
+
+  <entityname.envelope_black>Конверт с черной печатью</entityname.envelope_black>
+  <entitydescription.envelope_black>Конверт, запечатанный черной печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_black>
+
+  <entityname.envelope_blue>Конверт с синей печатью</entityname.envelope_blue>
+  <entitydescription.envelope_blue>Конверт, запечатанный синей печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_blue>
+
+  <entityname.envelope_brown>Конверт с коричневой печатью</entityname.envelope_brown>
+  <entitydescription.envelope_brown>Конверт, запечатанный коричневой печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_brown>
+
+  <entityname.envelope_green>Конверт с зелёной печатью</entityname.envelope_green>
+  <entitydescription.envelope_green>Конверт, запечатанный зелёной печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_green>
+
+  <entityname.envelope_purple>Конверт с фиолетовой печатью</entityname.envelope_purple>
+  <entitydescription.envelope_purple>Конверт, запечатанный фиолетовой печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_purple>
+
+  <entityname.envelope_red>Конверт с красной печатью</entityname.envelope_red>
+  <entitydescription.envelope_red>Конверт, запечатанный красной печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_red>
+
+  <entityname.envelope_turquoise>Конверт с бирюзовой печатью</entityname.envelope_turquoise>
+  <entitydescription.envelope_turquoise>Конверт, запечатанный бирюзовой печатью. Внутрь можно вложить документы или деньги</entitydescription.envelope_turquoise>
+
+  <entityname.golub_pochta>Голубиная почта</entityname.golub_pochta>
+  <entitydescription.golub_pochta>Клетка с почтовым голубем. Для того чтобы отправить письмо, правильно укажите отправителя</entitydescription.golub_pochta>
+
+
+</infotexts>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.red_mark>Red Seal</entityname.red_mark>
+  <entitydescription.red_mark>A red seal. It can be placed on paper or an envelope</entitydescription.red_mark>
+
+  <entityname.white_mark>White Seal</entityname.white_mark>
+  <entitydescription.white_mark>A white seal. It can be placed on paper or an envelope</entitydescription.white_mark>
+
+  <entityname.black_mark>Black Seal</entityname.black_mark>
+  <entitydescription.black_mark>A black seal. It can be placed on paper or an envelope</entitydescription.black_mark>
+
+  <entityname.purple_mark>Purple Seal</entityname.purple_mark>
+  <entitydescription.purple_mark>A purple seal. It can be placed on paper or an envelope</entitydescription.purple_mark>
+
+  <entityname.blue_mark>Blue Seal</entityname.blue_mark>
+  <entitydescription.blue_mark>A blue seal. It can be placed on paper or an envelope</entitydescription.blue_mark>
+
+  <entityname.brown_mark>Brown Seal</entityname.brown_mark>
+  <entitydescription.brown_mark>A brown seal. It can be placed on paper or an envelope</entitydescription.brown_mark>
+
+  <entityname.green_mark>Green Seal</entityname.green_mark>
+  <entitydescription.green_mark>A green seal. It can be placed on paper or an envelope</entitydescription.green_mark>
+
+  <entityname.yellow_mark>Yellow Seal</entityname.yellow_mark>
+  <entitydescription.yellow_mark>A yellow seal. It can be placed on paper or an envelope</entitydescription.yellow_mark>
+
+  <entityname.turquoise_mark>Turquoise Seal</entityname.turquoise_mark>
+  <entitydescription.turquoise_mark>A turquoise seal. It can be placed on paper or an envelope</entitydescription.turquoise_mark>
+
+  <entityname.envelope_no>Unsealed Envelope</entityname.envelope_no>
+  <entitydescription.envelope_no>An empty envelope. A seal can be placed on it</entitydescription.envelope_no>
+
+  <entityname.envelope_white>Envelope with a White Seal</entityname.envelope_white>
+  <entitydescription.envelope_white>An envelope sealed with a white seal. Documents or money can be placed inside</entitydescription.envelope_white>
+
+  <entityname.envelope_yellow>Envelope with a Yellow Seal</entityname.envelope_yellow>
+  <entitydescription.envelope_yellow>An envelope sealed with a yellow seal. Documents or money can be placed inside</entitydescription.envelope_yellow>
+
+  <entityname.envelope_black>Envelope with a Black Seal</entityname.envelope_black>
+  <entitydescription.envelope_black>An envelope sealed with a black seal. Documents or money can be placed inside</entitydescription.envelope_black>
+
+  <entityname.envelope_blue>Envelope with a Blue Seal</entityname.envelope_blue>
+  <entitydescription.envelope_blue>An envelope sealed with a blue seal. Documents or money can be placed inside</entitydescription.envelope_blue>
+
+  <entityname.envelope_brown>Envelope with a Brown Seal</entityname.envelope_brown>
+  <entitydescription.envelope_brown>An envelope sealed with a brown seal. Documents or money can be placed inside</entitydescription.envelope_brown>
+
+  <entityname.envelope_green>Envelope with a Green Seal</entityname.envelope_green>
+  <entitydescription.envelope_green>An envelope sealed with a green seal. Documents or money can be placed inside</entitydescription.envelope_green>
+
+  <entityname.envelope_purple>Envelope with a Purple Seal</entityname.envelope_purple>
+  <entitydescription.envelope_purple>An envelope sealed with a purple seal. Documents or money can be placed inside</entitydescription.envelope_purple>
+
+  <entityname.envelope_red>Envelope with a Red Seal</entityname.envelope_red>
+  <entitydescription.envelope_red>An envelope sealed with a red seal. Documents or money can be placed inside</entitydescription.envelope_red>
+
+  <entityname.envelope_turquoise>Envelope with a Turquoise Seal</entityname.envelope_turquoise>
+  <entitydescription.envelope_turquoise>An envelope sealed with a turquoise seal. Documents or money can be placed inside</entitydescription.envelope_turquoise>
+
+  <entityname.golub_pochta>Carrier Pigeon Post</entityname.golub_pochta>
+  <entitydescription.golub_pochta>A cage with a carrier pigeon. To send a letter, correctly specify the sender</entitydescription.golub_pochta>
+
+</infotexts>

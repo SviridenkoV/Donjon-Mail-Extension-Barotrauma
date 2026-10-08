@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+  <meta>
+    <author>Почтовое Расширение Донжон</author>
+    <id>DuckPochta</id>
+  </meta>
+  <dependencies>
+    <requirement name="ЭИК Донжон (ERC Donjon)" steamID="3652179166" />
+  </dependencies>
+</metadata>

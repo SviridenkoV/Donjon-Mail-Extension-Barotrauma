@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="Голубиная почта" identifier="golub_pochta" tags="woodgear,mediumitem,golub_pochta,veryheavy" allowattachitems="false" width="100" height="300" scale="0.52" category="Machine" GrabWhenSelected="true" subcategory="Medieval" impactsoundtag="impact_wood_heavy">
+    <sprite texture="%ModDir%/Structure/golub_pochta.png" sourcerect="0,0,100,100" depth="0.845" premultiplyalpha="false" origin="0.5,0.5"/>
+    <Body width="100" height="100" density="20" />
+    
+    <Fabricate suitablefabricators="fabricator,workbench2" requiredtime="20" >
+      <RequiredSkill identifier="mechanical" level="50" />
+      <RequiredItem identifier="wood_plank" amount="4" />
+      <RequiredItem identifier="iron_ingot" amount="2" />
+      <RequiredItem identifier="wire_medieval_metal" amount="1" />
+      <RequiredItem identifier="grainseed" amount="4" />
+      <RequiredItem identifier="saw_iron" amount="1" mincondition="0.10" usecondition="true" />
+    </Fabricate>
+
+    <Deconstruct time="15">
+      <Item identifier="wood_plank" amount="1" />
+    </Deconstruct>
+    
+    <Holdable slots="RightHand+LeftHand" selectkey="Action" pickkey="Use" msg="ItemMsgForceOpenCrowbar" PickingTime="7" holdpos="-50,0" holdangle="90" handle1="-10,0" handle2="10,0" aimable="false" attachable="true" attachedbydefault="true" AllowAttachInsideDoors="false" DisallowAttachingOverTags="stationarylamp,banya_medieval">
+      
+      <StatusEffect type="OnBroken" target="this">
+        <SpawnItem identifier="wood_plank" spawnposition="SameInventory" SpawnRotationType="None" SpawnIfNotInInventory="true" SpawnIfCantBeContained="true" spread="100" count="1" />
+        <Remove />
+      </StatusEffect>
+
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.35" comparison="and" setvalue="true">
+        <Conditional recoilstabilized="lte 0" />
+        <Conditional increasedmeleedamage="lte 30" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.6" comparison="or" setvalue="true">
+        <Conditional recoilstabilized="gt 0" />
+        <Conditional increasedmeleedamage="gt 30" />
+      </StatusEffect>
+
+      <requireditem identifier="crowbar" type="Equipped" />
+
+        <StatusEffect type="OnActive" target="This" interval="1" disabledeltatime="true">
+          <Conditional incrementalstun="gt 120" targetcontainer="true" />
+          <DropItem />
+        </StatusEffect>
+    </Holdable>
+    
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no,envelope_red,envelope_white,envelope_yellow,envelope_black,envelope_blue,envelope_brown,envelope_green,envelope_purple,envelope_turquoise">
+          <StatusEffect type="OnContaining" target="This" tags="fueled" interval="0.5" duration="0.6" />
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+
+      <LightComponent powerconsumption="0" ison="true" range="0" AllowInGameEditing="false">
+        <StatusEffect type="OnActive" targettype="This" checkconditionalalways="true" allowwhenbroken="true">
+              <Conditional HasStatusTag="new_pismo" />
+              <Sound file="%ModDir%/Sounds/golub.ogg" type="OnUse" range="1250" loop="true" />
+        </StatusEffect>
+      </LightComponent>
+
+    <Repairable selectkey="Action" header="textreb.repairing" deteriorationspeed="0.0" RepairThreshold="99" fixDurationHighSkill="100" fixDurationLowSkill="100" msg="textreb.repairhammer" hudpriority="10">
+        <IsActiveConditional attached="eq true" targetitemcomponent="Holdable" />
+        <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.1,0.27" style="ItemUI" />
+        <RequiredItem items="hammer" type="Equipped" />
+        <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+          <Affliction identifier="stun" strength="1" />
+        </StatusEffect>
+      </Repairable>
+
+      <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+        <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+        <requireditem items="screwdriver" type="Equipped"/>
+        <output name="signal_out" displayname="connection.signalout" />
+      </ConnectionPanel>
+
+      <MemoryComponent canbeselected="true" />
+      <MemoryComponent canbeselected="true" />
+
+      <CustomInterface canbeselected="true" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+        <Button text="Отправить">
+          <StatusEffect type="OnUse" targettype="This" allowwhenbroken="true">
+              <LuaHook name="GolubPochta.SendEnvelope.xmlhook" />
+          </StatusEffect>
+        </Button>
+      </CustomInterface>
+  </Item>
+</Items>
+
+  

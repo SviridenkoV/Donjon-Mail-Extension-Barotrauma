@@ -1,0 +1,883 @@
+<Items>
+  <Item name="Звук голубиной почты" identifier="golub_pochta_sound">
+    <Sprite texture="%ModDir%/Misc/golub_sound.png" depth="0.55" sourcerect="0,0,10,10" origin="0.5,0.5" />
+    <Body width="10" height="10" density="1" />
+    <LightComponent powerconsumption="0" ison="true" range="0">
+        <StatusEffect target="This" type="OnActive">
+            <Sound file="%ModDir%/Sounds/golub.ogg" type="OnActive" range="1000" volume="1" stream="false" loop="true" />
+        </StatusEffect>
+    </LightComponent>
+  </Item>
+  
+  <Item name="Красная печать" identifier="red_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="93,182,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem tag="redpaint" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_red" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Белая печать" identifier="white_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="0,0,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_white" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_white" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Черная печать" identifier="black_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="186,0,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_black" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_black" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Фиолетовая печать" identifier="purple_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="0,183,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_purple" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_purple" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Синяя печать" identifier="blue_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="0,91,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_blue" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_blue" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Коричневая печать" identifier="brown_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="93,93,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_brown" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_brown" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Зелёная печать" identifier="green_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="186,93,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_green" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_green" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+   <Item name="Желтая печать" identifier="yellow_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="93,0,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_yellow" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_yellow" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Бирюзовая печать" identifier="turquoise_mark" scale="0.1" category="Material" maxstacksize="8" maxstacksizecharacterinventory="4" subcategory="Medieval" tags="smallitem">
+    <Sprite texture="%ModDir%/Misc/Marks.png" depth="0.55" sourcerect="182,182,83,83" origin="0.5,0.5" />
+    <Body width="30" height="30" density="8" />
+    <Fabricate suitablefabricators="fabricator,distiller_medieval" requiredtime="30" amount="4">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="paint_turquoise" amount="1" />
+      <RequiredItem identifier="mead_erc" amount="4" />
+    </Fabricate>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" slotsperrow="4" uilabel="" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+        <Containable identifier="envelope_no">
+          <StatusEffect type="OnContaining" target="This" interval="1">
+            <SpawnItem identifiers="envelope_turquoise" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <Remove />
+          </StatusEffect>
+        </Containable>
+        <SlotIcon slotindex="0" texture="%ModDir%/UI/envelope_icon.png" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      </ItemContainer>
+  </Item>
+
+  <Item name="Конверт без печати" identifier="envelope_no" category="Misc" subcategory="Medieval" tags="smallitem,clothgear" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelope_no.png" depth="0.55" sourcerect="0,0,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      
+      <Fabricate suitablefabricators="fabricator,workbench2" requiredtime="15" amount="3">
+        <RequiredSkill identifier="mechanical" level="25" />
+        <RequiredItem identifier="wood_plank" amount="1" />
+      </Fabricate>
+  </Item>
+
+  <Item name="Конверт c белой печатью" identifier="envelope_white" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="0,0,58,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c желтой печатью" identifier="envelope_yellow" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="81,0,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c черной печатью" identifier="envelope_black" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="162,0,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c синей печатью" identifier="envelope_blue" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="1,62,58,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c коричневой печатью" identifier="envelope_brown" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="81,62,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c зелёной печатью" identifier="envelope_green" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="162,62,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c фиолетовой печатью" identifier="envelope_purple" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="1,123,58,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+   <Item name="Конверт c красной печатью" identifier="envelope_red" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="81,123,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="1" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+  <Item name="Конверт c бирюзовой печатью" identifier="envelope_turquoise" category="Misc" subcategory="Medieval" tags="smallitem,clothgear,envelopes" impactsoundtag="impact_soft" cargocontaineridentifier="metalcrate" showcontentsintooltip="false" scale="0.5" HideConditionBar="true" maxstacksize="8" maxstacksizecharacterinventory="4">
+      <Sprite texture="%ModDir%/Misc/envelopes.png" depth="0.55" sourcerect="162,123,59,45" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Misc/envelope_open.png" sourcerect="0,0,59,45" depth="0.55" origin="0.495,0.53" maxcondition="90" />
+      <PreferredContainer secondary="ancientcrate_clothes_t1,ancientcrate_clothes_t1_red,ancientcrate_clothes_t1_blue" amount="1" spawnprobability="0.1" />
+      <PreferredContainer secondary="ancientcrate_clothes_t2,ancientcrate_clothes_t2_red,ancientcrate_clothes_t2_blue" amount="1" spawnprobability="0.1" />
+      <Price baseprice="25" sold="false" />
+      <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
+      <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
+      <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+          <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
+          </StatusEffect>
+          <StatusEffect type="OnRemoved" targettype="This" allowwhenbroken="true">
+            <Sound file="%ModDir%/Sounds/TakeOut1.ogg" range="750" selectionmode="random" />
+            <Sound file="%ModDir%/Sounds/TakeOut2.ogg" range="750" />
+          </StatusEffect>
+        </Containable>
+      </ItemContainer>
+      <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <Button text="Запечатать">
+        <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true">
+          <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="Открыть конверт (1 раз)">
+        <StatusEffect type="OnUse" targettype="Contained" checkconditionalalways="true" conditionalComparison="and">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" TargetContainer="true" />
+          <Use />
+        </StatusEffect>
+        <StatusEffect type="OnUse" targettype="This" Condition="5" setvalue="true" targetitemcomponent="ItemContainer" drawinventory="true" condition="5">
+          <Conditional drawinventory="false" targetitemcomponent="ItemContainer" />
+          <Sound file="%ModDir%/Sounds/OpenLetter.ogg" range="500" />
+        </StatusEffect>
+      </Button>
+      <Button text="убрать печать">
+        <StatusEffect type="OnUse" targettype="This" interval="1">
+            <SpawnItem identifiers="envelope_no" spawnposition="SameInventory" count="1" autoequip="false" SpawnIfInventoryFull="true" />
+            <Sound file="%ModDir%/Sounds/OpenLetter.ogg" selectionmode="random" range="600" />
+            <DropContainedItems />
+            <Remove />
+          </StatusEffect>
+        </Button>
+    </CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.05" style="ItemUI" />
+      <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+    </CustomInterface>
+  </Item>
+
+    <Override>
+      <Item name="Стопка бумаг" identifier="writablepaper_medieval" health="40" maxstacksize="8" maxstacksizecharacterinventory="1" category="Misc" Subcategory="Medieval" Tags="smallitem,money,canbedyed" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_paper" isshootable="true" damagedbyrepairtools="true" damagedbyprojectiles="true">
+        <Upgrade gameversion="0.9.9000.0" scale="0.25" />
+        <Price baseprice="9" sold="false" minleveldifficulty="0">
+          <Price storeidentifier="merchantstronghold" multiplier="1.0" sold="true" />
+        </Price>
+        <PreferredContainer primary="crewcab" secondary="outposttrashcan" minamount="1" maxamount="1" spawnprobability="0.05" />
+        <InventoryIcon texture="%ModDir%/Misc/Minerals.png" sourcerect="820,4,55,66" origin="0.5,0.5" />
+        <Sprite texture="%ModDir%/Misc/Minerals.png" sourcerect="752,3,64,82" depth="0.54" origin="0.5,0.5" />
+        <Body width="80" height="75" density="10.1" />
+        <Fabricate suitablefabricators="fabricator,workbench2" requiredtime="10" amount="3">
+          <RequiredItem tag="dye_black" />
+          <RequiredItem identifier="wood_plank" />
+        </Fabricate>
+        <PowerContainer rechargespeed="1.0" capacity="1.0" vulnerabletoemp="False" canbeselected="false" maxrechargespeed="3000.0" maxoutput="0.0" />
+        <Deconstruct time="2" />
+        <Holdable slots="Any,RightHand,LeftHand" msg="ItemMsgPickUpSelect" pickkey="Use" PickingTime="1.5" aimpos="65,-10" holdpos="45,-10" handle1="0,-35" holdangle="-10" attachable="true" aimable="true">
+
+          <StatusEffect type="OnFire" target="This" Condition="-5.0" />
+          <StatusEffect type="OnBroken" target="This" Condition="-100.0">
+            <Remove />
+          </StatusEffect>
+          <StatusEffect type="OnActive" target="This" interval="0.5" readonly="false" charge="1" setvalue="true" comparison="and">
+            <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+          </StatusEffect>
+          
+          <StatusEffect type="OnActive" target="This" interval="0.5" readonly="true" charge="0" setvalue="true" comparison="and">
+            <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+          </StatusEffect>
+
+          <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="false">
+          
+            <IsActiveConditional Charge="gte 1" targetitemcomponent="PowerContainer" />
+            <GuiFrame relativesize="0.3,0.35" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,0.22" style="Parchment" />
+
+            <Button text="textreb.makesound">
+              <StatusEffect type="OnUse" target="This" interval="1" disabledeltatime="true" comparison="and">
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.weaponsbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" weapons="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_weapons="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_weapons" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_weapons" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" weapons="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_weapons="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.mechanicalbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" mechanical="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_mechanical="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_mechanical" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_mechanical" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" mechanical="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_mechanical="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.electricalbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" electrical="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_electrical="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_electrical" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_electrical" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" electrical="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_electrical="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.medicalbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" medical="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_medical="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_medical" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_medical" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" medical="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_medical="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.miningbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" mining="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_mining="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_mining" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_mining" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" mining="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_mining="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="textreb.helmbookattempt">
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="and">
+                <Conditional hasstatustag="eq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" helm="gte 25" targetcontainer="true" />
+                <Conditional skill_gained_helm="gte 3" targetcontainer="true" />
+                <ReduceAffliction identifier="skill_gained_helm" amount="3" />
+                <Sound file="%ModDir%/Sounds/drawing.ogg" range="500" selectionmode="Random" />
+                <SpawnItem identifiers="researchbook_medieval_helm" spawnposition="SameInventory" autoequip="false" SpawnIfInventoryFull="true" />
+                <RemoveItem />
+              </StatusEffect>
+              <StatusEffect type="OnUse" target="This,Character" disabledeltatime="true" comparison="or">
+                <Conditional hasstatustag="neq has_ink" targetcontainer="true" />
+                <Conditional skillrequirement="true" helm="lt 25" targetcontainer="true" />
+                <Conditional skill_gained_helm="lt 3" targetcontainer="true" />
+                <Sound file="%ModDir%/Sounds/clueless.ogg" range="400" selectionmode="Random" />
+              </StatusEffect>
+            </Button>
+
+            <Button text="Поставить печати (только 1 раз!)">
+              <StatusEffect type="OnUse" targettype="This" targetitemcomponent="ItemContainer" drawinventory="false" checkconditionalalways="true" condition="100">
+                <Conditional drawinventory="true" targetitemcomponent="ItemContainer" />
+                <Sound file="%ModDir%/Sounds/Stamp.ogg" range="500" />
+              </StatusEffect>
+            </Button>
+          </CustomInterface>
+        </Holdable>
+
+        <ItemLabel scrollable="false" padding="1,3,1,3" textcolor="0,0,0,1" textscale="0.6" UseMonospaceFont="True" />
+
+        <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+          <IsActiveConditional Charge="gte 1" targetitemcomponent="PowerContainer" />
+          <GuiFrame relativesize="0.3,0.1" anchor="CenterRight" pivot="BottomRight" relativeoffset="0.006,-0.14" style="ItemUI" />
+          <TextBox name="Text" text="Заголовок (26 сим.)" propertyname="Text" maxtextlength="26" fallbackdisplayname="Text" />
+        </CustomInterface>
+
+        <Terminal canbeselected="true" msg="ItemMsgInteractSelect" AllowInGameEditing="false" drawhudwhenequipped="true" UseMonospaceFont="True" AutoHideScrollbar="true" linestartsymbol="" marginmultiplier="1.5" textcolor="50,50,50,255">
+          <GuiFrame relativesize="0.3,0.5" anchor="CenterLeft" style="Parchment" hidedragicons="false" />
+        </Terminal>
+
+        <ItemContainer capacity="4" maxstacksize="1" canbeselected="true" hideitems="false" itempos="55,-70" itemsperrow="50" iteminterval="-10,0" containedspritedepth="0.539">
+          <SlotIcon slotindex="0" texture="%ModDir%/UI/mark_icon.png" sourcerect="0,0,190,179" origin="0.5,0.5" />
+          <SlotIcon slotindex="1" texture="%ModDir%/UI/mark_icon.png" sourcerect="0,0,190,179" origin="0.5,0.5" />
+          <SlotIcon slotindex="2" texture="%ModDir%/UI/mark_icon.png" sourcerect="0,0,190,179" origin="0.5,0.5" />
+          <SlotIcon slotindex="3" texture="%ModDir%/UI/mark_icon.png" sourcerect="0,0,190,179" origin="0.5,0.5" />
+          <Containable items="turquoise_mark,yellow_mark,green_mark,brown_mark,blue_mark,purple_mark,black_mark,white_mark,red_mark" />
+        </ItemContainer>
+      </Item>
+    </Override>
+
+</Items>
+
