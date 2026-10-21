@@ -231,7 +231,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -284,7 +284,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -337,7 +337,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -390,7 +390,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -443,7 +443,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -496,7 +496,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -549,7 +549,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -602,7 +602,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />
@@ -655,7 +655,7 @@
       <Body width="40" height="40" density="6" friction="0.8" restitution="0.01" />
       <Throwable characterusable="true" slots="Any,RightHand,LeftHand" throwforce="1.5" holdpos="40,-30" handle1="-10,-3" holdangle="30" aimpos="45,30" msg="ItemMsgPickUpSelect"></Throwable>
       <ItemContainer hideitems="true" removecontaineditemsondeconstruct="true" capacity="2" maxstacksize="50">
-        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint" excludeditems="toolbox,toolbelt">
+        <Containable items="identitycard,money,valuableinfocontainer,key,blueprint,poop" excludeditems="toolbox,toolbelt">
           <StatusEffect type="OnInserted" targettype="This" allowwhenbroken="true">
             <Sound file="%ModDir%/Sounds/PutIn1.ogg" range="750" selectionmode="random" />
             <Sound file="%ModDir%/Sounds/PutIn2.ogg" range="750" />

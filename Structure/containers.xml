@@ -71,14 +71,22 @@
         <output name="signal_out" displayname="connection.signalout" />
       </ConnectionPanel>
 
-      <MemoryComponent canbeselected="true" />
-      <MemoryComponent canbeselected="true" />
+      <MemoryComponent canbeselected="true" Value="КудаОтправить" />
+      <SignalCheckComponent output="Не трогать" falseoutput="Не трогать" targetsignal="НазваниеПочты" pickingtime="0" canbepicked="False" allowingameediting="True" msg="" />
 
       <CustomInterface canbeselected="true" allowuioverlap="true">
-        <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+        <GuiFrame relativesize="0.2,0.15" anchor="CenterRight" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
         <Button text="Отправить">
           <StatusEffect type="OnUse" targettype="This" allowwhenbroken="true">
               <LuaHook name="GolubPochta.SendEnvelope.xmlhook" />
+          </StatusEffect>
+        </Button>
+      </CustomInterface>
+      <CustomInterface canbeselected="true" allowuioverlap="true">
+        <GuiFrame relativesize="0.2,0.15" anchor="CenterLeft" pivot="BottomLeft" relativeoffset="0.006,-0.05" style="ItemUI" />
+        <Button text="Список почты">
+          <StatusEffect type="OnUse" targettype="This" allowwhenbroken="true">
+              <LuaHook name="GolubPochta.ListStations.xmlhook" />
           </StatusEffect>
         </Button>
       </CustomInterface>
